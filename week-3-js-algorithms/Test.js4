@@ -1,0 +1,8 @@
+function num ( a,b) {
+  return (a+b)   
+}
+
+console.log(num(1,2))
+console.log(num(2, 2))   
+console.log(num(55, 2))  
+

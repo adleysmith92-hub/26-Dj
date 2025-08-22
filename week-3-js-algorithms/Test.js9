@@ -1,0 +1,15 @@
+function compareAge(name, age) {
+    const myAge = 33
+
+    if (age > myAge) {
+      return '(Joel) is older than me.';
+    } else if (age < myAge) {
+        return '(Samuel) is younger than me.';
+    } else {
+        return '(Lily) is the same age as me.';
+    } 
+    }
+
+console.log(compareAge("Joel", 36))   // "Joel is older than me."
+console.log(compareAge("Samuel", 24)) // "Samuel is younger than me."
+console.log(compareAge("Lily", 28))   // "Lily is older than me."
