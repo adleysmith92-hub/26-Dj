@@ -1,0 +1,25 @@
+function removeDuplicates(arr) {
+  let result = [];
+  for (let i = 0; i < arr.length; i++) {
+    if (!result.includes(arr[i])) {
+      result.push(arr[i]);
+    }
+  }
+  return result;
+}
+
+// Usage examples:
+console.log(removeDuplicates([1, 2, 2, 3, 3, 4])); // [1, 2, 3, 4]
+console.log(removeDuplicates(["a", "a", "b", "b", "c"])); // ["a", "b", "c"]
+
+
+
+//Could you set?
+
+//function removeDuplicates(arr) {
+  //return [...new Set(arr)];
+
+
+// Usage examples:
+//console.log(removeDuplicates([1, 2, 2, 3, 3, 4])); // [1, 2, 3, 4]
+//console.log(removeDuplicates(["a", "a", "b", "b", "c"])); // ["a", "b", "c"]
